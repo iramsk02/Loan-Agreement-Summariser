@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+
+  .prose h1,
+  .prose h2,
+  .prose h3 {
+    @apply font-bold text-white mt-6 mb-4 tracking-tighter;
+  }
+
+  .prose h1 {
+    @apply text-2xl;
+  }
+
+  .prose h2 {
+    @apply text-xl;
+  }
+
+  .prose h3 {
+    @apply text-lg;
+  }
+
+  .prose p {
+    @apply mb-4 leading-relaxed text-neutral-300;
+  }
+
+  .prose ul,
+  .prose ol {
+    @apply mb-6 ml-6 list-disc text-neutral-300;
+  }
+
+  .prose li {
+    @apply mb-2;
+  }
+
+  .prose strong {
+    @apply text-white font-semibold;
+  }
+
+  .prose hr {
+    @apply border-white/5 my-8;
+  }
+}
